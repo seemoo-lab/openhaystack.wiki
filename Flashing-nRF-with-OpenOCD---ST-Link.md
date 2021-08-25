@@ -35,4 +35,4 @@ Some nRF chips in a small form factor need to be flashed manually. Either by usi
    resume
    ```
 
-
+This tutorial is largely based on comment of @sthorley [here](https://github.com/seemoo-lab/openhaystack/issues/35#issuecomment-828338751)
