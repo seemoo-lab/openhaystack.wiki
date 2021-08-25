@@ -36,3 +36,5 @@ Some nRF chips in a small form factor need to be flashed manually. Either by usi
    ```
 
 This tutorial is largely based on comment of @sthorley [here](https://github.com/seemoo-lab/openhaystack/issues/35#issuecomment-828338751)
+
+![NRF52 Pins](https://github.com/seemoo-lab/openhaystack/blob/main/Resources/Pins-NRF52832.jpg?raw=true)
