@@ -15,7 +15,7 @@ Some nRF chips in a small form factor need to be flashed manually. Either by usi
     ```bash
     telnet localhost 4444
     ```
-5.1 You can get all available commands using the `help` command 
+   You can get all available commands using the `help` command 
 6. Stop the execution with `halt` 
 7. You can backup the existing firmware: 
     ```bash
@@ -25,6 +25,14 @@ Some nRF chips in a small form factor need to be flashed manually. Either by usi
    ```bash
     nrf5 mass_erase
    ```
-9. 
+9. Verify and program your device by using (use the .bin not .hex file) 
+   ```bash
+   program /your/path/to/the/firmware.bin verify
+   program /your/path/to/the/firmware.bin
+   ```
+10. Resume the execution
+   ```bash
+   resume
+   ```
 
 
